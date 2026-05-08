@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "build": "npm run check",
+    "start": "node server.js",
+    "check": "node check-site.js && node --check assets/site.js && node --check server.js && node --check create-pdfs.js",
+    "pdfs": "node create-pdfs.js"
+  },
+  "dependencies": {}
+}
